@@ -4,6 +4,21 @@ import '../styles/global.css'
 
 <html lang="en">
   <head>
+    <style is:inline>
+      .skip-link {
+        position: absolute;
+        top: -40px;
+        left: 0;
+        background: #000;
+        color: #fff;
+        padding: 8px;
+        z-index: 100;
+        transition: top 0.3s;
+      }
+      .skip-link:focus {
+        top: 0;
+      }
+    </style>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width" />
 
@@ -53,10 +68,32 @@ import '../styles/global.css'
     <script is:inline>
       const theme = localStorage.getItem('theme') ?? 'dark';
       document.documentElement.classList.toggle('dark', theme === 'dark');
+
+      const lang = localStorage.getItem('lang') ?? 'pt';
+      const langMap = {
+        pt: 'pt-BR',
+        en: 'en',
+        es: 'es'
+      };
+      document.documentElement.lang = langMap[lang] || 'pt-BR';
+
+      // Update skip link text on load
+      const skipLinkTranslations = {
+        'pt-BR': 'Pular para o conteúdo',
+        'en': 'Skip to content',
+        'es': 'Saltar al contenido'
+      };
+      const skipLink = document.querySelector('.skip-link');
+      if (skipLink) {
+        skipLink.textContent = skipLinkTranslations[langMap[lang]] || skipLinkTranslations['pt-BR'];
+      }
     </script>
   </head>
   <body class="bg-white dark:bg-zinc-900 text-zinc-900 dark:text-white">
-    <slot />
+    <a href="#main" class="skip-link" data-i18n="aria.skipLink">Pular para o conteúdo</a>
+    <main id="main">
+      <slot />
+    </main>
     <script is:inline>
     if ('serviceWorker' in navigator) {
       window.addEventListener('load', () => {

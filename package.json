@@ -1,5 +1,5 @@
 {
-  "name": "",
+  "name": "portfolio",
   "type": "module",
   "version": "0.0.1",
   "engines": {
@@ -9,11 +9,21 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "astro": "astro"
+    "astro": "astro",
+    "prepare": "husky",
+    "check-i18n": "tsx scripts/check-i18n.ts",
+    "check-wcag": "tsx scripts/check-wcag.ts",
+    "lint": "astro check"
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.3.3",
     "astro": "^7.4.1",
+    "husky": "^9.1.7",
     "tailwindcss": "^4.3.3"
+  },
+  "devDependencies": {
+    "@axe-core/cli": "^4.14.1",
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15"
   }
 }

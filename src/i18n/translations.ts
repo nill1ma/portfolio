@@ -1,6 +1,15 @@
 export const translations = {
   pt: {
     nav: { about: 'Sobre', technologies: 'Tecnologias', experience: 'Experiência', projects: 'Projetos', contact: 'Contato', cta: 'Vamos trabalhar juntos?' },
+    aria: {
+      themeToggle: 'Alternar tema',
+      langPt: 'Mudar idioma para Português',
+      langEn: 'Mudar idioma para Inglês',
+      langEs: 'Mudar idioma para Espanhol',
+      menuToggle: 'Abrir menu',
+      installApp: 'Instalar app',
+      skipLink: 'Pular para o conteúdo',
+    },
     technologies: { title: 'Tecnologias' },
     hero: { greeting: 'Olá, meu nome é', role: 'Senior Frontend Developer', bio: 'Mais de 10 anos construindo interfaces modernas, acessíveis, com suporte a PWA e bem testadas — com Jest, React Testing Library, Cypress e Playwright. Atualmente na Ci&T.', stats: { years: 'anos de experiência', projects: 'projetos entregues', companies: 'empresas', stacks: 'stacks principais' } },
     experience: {
@@ -50,6 +59,15 @@ export const translations = {
   },
   en: {
     nav: { about: 'About', technologies: 'Technologies', experience: 'Experience', projects: 'Projects', contact: 'Contact', cta: "Let's work together?" },
+    aria: {
+      themeToggle: 'Toggle theme',
+      langPt: 'Switch language to Portuguese',
+      langEn: 'Switch language to English',
+      langEs: 'Switch language to Spanish',
+      menuToggle: 'Open menu',
+      installApp: 'Install app',
+      skipLink: 'Skip to content',
+    },
     technologies: { title: 'Technologies' },
     hero: { greeting: 'Hi, my name is', role: 'Senior Frontend Developer', bio: 'Over 10 years building modern, accessible, PWA-ready and well-tested interfaces — with Jest, React Testing Library, Cypress and Playwright. Currently at Ci&T.', stats: { years: 'years of experience', projects: 'projects delivered', companies: 'companies', stacks: 'main stacks' } },
     experience: {
@@ -99,6 +117,15 @@ export const translations = {
   },
   es: {
     nav: { about: 'Sobre mí', technologies: 'Tecnologías', experience: 'Experiencia', projects: 'Proyectos', contact: 'Contacto', cta: '¿Vamos a trabajar juntos?' },
+    aria: {
+      themeToggle: 'Cambiar tema',
+      langPt: 'Cambiar idioma a Portugués',
+      langEn: 'Cambiar idioma a Inglés',
+      langEs: 'Cambiar idioma a Español',
+      menuToggle: 'Abrir menú',
+      installApp: 'Instalar app',
+      skipLink: 'Saltar al contenido',
+    },
     technologies: { title: 'Tecnologías' },
     hero: { greeting: 'Hola, mi nombre es', role: 'Desarrollador Frontend Senior', bio: 'Más de 10 años construyendo interfaces modernas, accesibles, con soporte PWA y bien testeadas — con Jest, React Testing Library, Cypress y Playwright. Actualmente en Ci&T.', stats: { years: 'años de experiencia', projects: 'proyectos entregados', companies: 'empresas', stacks: 'stacks principales' } },
     experience: {
