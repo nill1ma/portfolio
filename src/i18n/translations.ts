@@ -40,6 +40,7 @@ export const translations = {
       github: 'GitHub',
       viewProject: 'Ver projeto',
       newTab: '(abre em nova aba)',
+      screenshotAlt: 'Captura de tela do {name}',
     },
     contact: {
       title: 'Vamos conversar?',
@@ -98,6 +99,7 @@ export const translations = {
       github: 'GitHub',
       viewProject: 'View project',
       newTab: '(opens in a new tab)',
+      screenshotAlt: 'Screenshot of {name}',
     },
     contact: {
       title: "Let's talk?",
@@ -156,6 +158,7 @@ export const translations = {
       github: 'GitHub',
       viewProject: 'Ver proyecto',
       newTab: '(se abre en una pestaña nueva)',
+      screenshotAlt: 'Captura de pantalla de {name}',
     },
     contact: {
       title: '¿Hablemos?',

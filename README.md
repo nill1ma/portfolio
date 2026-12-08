@@ -61,7 +61,7 @@ Padrões que o projeto segue:
 - Hierarquia de títulos: um `h1` (nome), `h2` por seção, `h3` em cards e experiências.
 - Contraste mínimo de 4.5:1 para texto e 3:1 para bordas de campos, nos dois temas.
 - Foco visível em todos os elementos interativos (`:focus-visible` em `global.css`); nunca use `outline: none` sem substituto.
-- Ícones decorativos com `aria-hidden="true"`; imagens informativas com `alt`.
+- Ícones decorativos com `aria-hidden="true"` (SVG) ou `alt=""` (img ao lado do nome da tecnologia); screenshots dos cards com `alt` traduzido via `data-i18n-alt="card.screenshotAlt"` + `data-i18n-name`.
 - Links que abrem nova aba trazem o aviso `card.newTab` em texto `sr-only`.
 - O nome acessível de um controle precisa conter o texto visível (evite `aria-label` diferente do texto).
 - Campos de formulário com `<label>` (pode ser `sr-only`) e `autocomplete`.
@@ -73,7 +73,7 @@ Meça sempre no build de produção com `npm run lighthouse` e abra **`http://lo
 
 ## Adicionando um projeto
 
-1. Coloque o screenshot em `public/images/<nome>.jpg`.
+1. Coloque o screenshot em `public/images/<nome>.webp` (WebP, ~800 px de largura, recorte 4:3).
 2. Adicione um `<ProjectCard>` em `src/pages/index.astro` (seção `#projetos`) com `name`, `image`, `description` (fallback PT), `i18nKey="projects.<chave>.description"`, `stack`, `githubUrl?`, `liveUrl?`.
 3. Adicione `projects.<chave>.description` em `pt`, `en` e `es`.
 4. Rode `npm run check-i18n` e `npm run check-wcag`.

@@ -134,6 +134,14 @@
       const value = key.split('.').reduce((obj: any, k) => obj?.[k], t);
       if (value) el.textContent = value;
     });
+    // Update alt texts ({name} é substituído por data-i18n-name)
+    document.querySelectorAll('[data-i18n-alt]').forEach(el => {
+      const key = el.getAttribute('data-i18n-alt')!;
+      const value = key.split('.').reduce((obj: any, k) => obj?.[k], t);
+      if (typeof value === 'string') {
+        el.setAttribute('alt', value.replace('{name}', el.getAttribute('data-i18n-name') ?? ''));
+      }
+    });
     // Update aria-labels
     document.querySelectorAll('[data-aria-key]').forEach(el => {
       const key = el.getAttribute('data-aria-key')!;
@@ -230,7 +238,7 @@
   }
 
   .header-name {
-    @apply text-sm font-semibold text-zinc-900;
+    @apply text-sm font-semibold text-zinc-900 min-w-0 truncate;
   }
   :global(.dark) .header-name { @apply text-white; }
 
@@ -243,6 +251,12 @@
   @media (max-width: 768px) {
     .desktop-nav { @apply hidden; }
     .mobile-controls { @apply flex; }
+  }
+
+  /* Reflow em 320px (WCAG 1.4.10): menos respiro e o nome cede espaço aos controles */
+  @media (max-width: 400px) {
+    .header-inner { @apply px-4 gap-2; }
+    .mobile-controls { @apply gap-2 shrink-0; }
   }
 
   /* Mobile dropdown */

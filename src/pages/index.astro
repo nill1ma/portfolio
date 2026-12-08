@@ -620,7 +620,8 @@ import ProjectCard from '../components/ProjectCard.astro';
     .hero-left { align-items: center; }
     .hero-bio { text-align: center; max-width: 100%; }
     .hero-links { justify-content: center; }
-    .hero-name { font-size: 2.5rem; line-height: 1.2; }
+    .hero-name { font-size: clamp(2rem, 10vw, 2.5rem); line-height: 1.2; white-space: normal; }
+    .hero-left { max-width: 100%; }
     .hero-bio { max-width: 100%; }
     .hero-links { flex-wrap: wrap; }
     .hero-scroll { display: none; }
