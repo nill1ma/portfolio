@@ -15,6 +15,7 @@ Site pessoal (one-page) em [Astro](https://astro.build) + Tailwind CSS v4, com s
 | `npm run dev`          | Sobe o servidor local em `http://localhost:4321`                 |
 | `npm run build`        | Gera o site estático em `./dist/`                                |
 | `npm run preview`      | Serve o build localmente                                         |
+| `npm run lighthouse`   | Build + preview fixo em `http://localhost:4330` para medir       |
 | `npm run lint`         | `astro check` (tipos e diagnósticos dos arquivos `.astro`/`.ts`) |
 | `npm run check-i18n`   | Garante que PT, EN e ES têm exatamente as mesmas chaves          |
 | `npm run check-wcag`   | Build + servidor próprio na porta 4329 + axe (WCAG 2.0/2.1 A + AA) |
@@ -68,7 +69,7 @@ Padrões que o projeto segue:
 
 ## Lighthouse
 
-Meça sempre no build de produção (`npm run build && npm run preview`), em aba anônima. No `npm run dev` o JS e o CSS não são minificados e a toolbar de dev do Astro entra na página, o que derruba Performance e gera falsos alertas de SEO e contraste.
+Meça sempre no build de produção com `npm run lighthouse` e abra **`http://localhost:4330`** em aba anônima. Confira a porta: se outro `astro dev` estiver aberto, ele ocupa 4321/4322 e o Lighthouse mede o modo dev sem perceber. O `astro preview` do Astro 7 roda em segundo plano e não sobe um segundo preview do mesmo projeto: se já houver um, ele só mostra o endereço antigo. Por isso o script para o preview anterior antes de subir o novo. No `npm run dev` o JS e o CSS não são minificados e a toolbar de dev do Astro entra na página, o que derruba Performance e gera falsos alertas de SEO e contraste.
 
 ## Adicionando um projeto
 

@@ -9,6 +9,7 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
+    "lighthouse": "(astro preview stop || true) && astro build && astro preview --port 4330",
     "astro": "astro",
     "prepare": "husky",
     "check-i18n": "tsx scripts/check-i18n.ts",
