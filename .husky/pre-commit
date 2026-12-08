@@ -1,1 +1,1 @@
-npm run check-i18n && npm run lint
+npm run check-i18n && npm run check-wcag && npm run lint

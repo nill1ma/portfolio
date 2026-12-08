@@ -6,23 +6,23 @@
     <span class="header-name">Avanilson Santos</span>
 
     <!-- Desktop nav -->
-    <nav class="desktop-nav">
+    <nav class="desktop-nav" aria-label="Main navigation" data-aria-key="aria.mainNav">
       <a href="#sobre" class="nav-link" data-i18n="nav.about">Sobre</a>
       <a href="#technologies" class="nav-link" data-i18n="nav.technologies">Tecnologias</a>
       <a href="#experiencia" class="nav-link" data-i18n="nav.experience">Experiência</a>
       <a href="#projetos" class="nav-link" data-i18n="nav.projects">Projetos</a>
       <a href="#cta" class="nav-link nav-link--cta" data-i18n="nav.cta">Vamos trabalhar juntos?</a>
 
-      <div class="lang-switcher">
+      <div class="lang-switcher" role="group" aria-label="Language" data-aria-key="aria.language">
         <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
-        <button class="lang-btn" data-lang="pt" aria-label="Mudar idioma para Português" data-aria-key="aria.langPt" title="Português">PT</button>
+        <button class="lang-btn" data-lang="pt" lang="pt-BR" aria-pressed="false" title="Português">PT<span class="sr-only"> — Português</span></button>
         <span class="lang-divider" aria-hidden="true">|</span>
-        <button class="lang-btn" data-lang="en" aria-label="Switch language to English" data-aria-key="aria.langEn" title="English">EN</button>
+        <button class="lang-btn" data-lang="en" lang="en" aria-pressed="false" title="English">EN<span class="sr-only"> — English</span></button>
         <span class="lang-divider" aria-hidden="true">|</span>
-        <button class="lang-btn" data-lang="es" aria-label="Cambiar idioma a Español" data-aria-key="aria.langEs" title="Español">ES</button>
+        <button class="lang-btn" data-lang="es" lang="es" aria-pressed="false" title="Español">ES<span class="sr-only"> — Español</span></button>
       </div>
 
-      <button id="theme-toggle" class="theme-btn" aria-label="Alternar tema" aria-pressed="false" data-aria-key="aria.themeToggle">
+      <button id="theme-toggle" class="theme-btn" aria-label="Dark mode" aria-pressed="false" data-aria-key="aria.themeToggle">
         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="icon-sun" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="icon-moon" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
       </button>
@@ -30,26 +30,26 @@
 
     <!-- Mobile controls bar -->
     <div class="mobile-controls">
-      <div class="lang-switcher">
+      <div class="lang-switcher" role="group" aria-label="Language" data-aria-key="aria.language">
         <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
-        <button class="lang-btn" data-lang="pt" aria-label="Mudar idioma para Português" data-aria-key="aria.langPt" title="Português">PT</button>
+        <button class="lang-btn" data-lang="pt" lang="pt-BR" aria-pressed="false" title="Português">PT<span class="sr-only"> — Português</span></button>
         <span class="lang-divider" aria-hidden="true">|</span>
-        <button class="lang-btn" data-lang="en" aria-label="Switch language to English" data-aria-key="aria.langEn" title="English">EN</button>
+        <button class="lang-btn" data-lang="en" lang="en" aria-pressed="false" title="English">EN<span class="sr-only"> — English</span></button>
         <span class="lang-divider" aria-hidden="true">|</span>
-        <button class="lang-btn" data-lang="es" aria-label="Cambiar idioma a Español" data-aria-key="aria.langEs" title="Español">ES</button>
+        <button class="lang-btn" data-lang="es" lang="es" aria-pressed="false" title="Español">ES<span class="sr-only"> — Español</span></button>
       </div>
 
-      <button id="pwa-install-btn" class="pwa-btn hidden" aria-label="Instalar app" data-aria-key="aria.installApp">
+      <button id="pwa-install-btn" class="pwa-btn hidden">
         <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-        <span>Instalar</span>
+        <span data-i18n="aria.installApp">Instalar app</span>
       </button>
 
-      <button id="theme-toggle-mobile" class="theme-btn" aria-label="Alternar tema" aria-pressed="false" data-aria-key="aria.themeToggle">
+      <button id="theme-toggle-mobile" class="theme-btn" aria-label="Dark mode" aria-pressed="false" data-aria-key="aria.themeToggle">
         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="icon-sun" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
         <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="icon-moon" aria-hidden="true"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
       </button>
 
-      <button id="menu-toggle" class="menu-btn" aria-label="Abrir menu" aria-expanded="false" data-aria-key="aria.menuToggle">
+      <button id="menu-toggle" class="menu-btn" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-menu" data-aria-key="aria.menuToggle">
         <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-menu" aria-hidden="true"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
         <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="icon-close hidden" aria-hidden="true"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
       </button>
@@ -57,13 +57,13 @@
   </div>
 
   <!-- Mobile dropdown menu (nav links only) -->
-  <div id="mobile-menu" class="mobile-menu hidden">
+  <nav id="mobile-menu" class="mobile-menu hidden" aria-label="Main navigation" data-aria-key="aria.mainNav">
     <a href="#sobre" class="mobile-link" data-i18n="nav.about">Sobre</a>
     <a href="#technologies" class="mobile-link" data-i18n="nav.technologies">Tecnologias</a>
     <a href="#experiencia" class="mobile-link" data-i18n="nav.experience">Experiência</a>
     <a href="#projetos" class="mobile-link" data-i18n="nav.projects">Projetos</a>
     <a href="#cta" class="mobile-link" data-i18n="nav.cta">Vamos trabalhar juntos?</a>
-  </div>
+  </nav>
 </header>
 
 <script>
@@ -102,7 +102,9 @@
   function applyLanguage(lang: Language) {
     const t = translations[lang];
     document.querySelectorAll('.lang-btn').forEach(btn => {
-      btn.classList.toggle('lang-btn--active', btn.getAttribute('data-lang') === lang);
+      const isActive = btn.getAttribute('data-lang') === lang;
+      btn.classList.toggle('lang-btn--active', isActive);
+      btn.setAttribute('aria-pressed', String(isActive));
     });
     document.querySelectorAll('[data-i18n]').forEach(el => {
       const key = el.getAttribute('data-i18n')!;
@@ -163,13 +165,23 @@
     menuToggle.querySelector('.icon-close')?.classList.toggle('hidden', !isOpen);
   });
 
+  function closeMobileMenu() {
+    mobileMenu?.classList.add('hidden');
+    menuToggle?.setAttribute('aria-expanded', 'false');
+    menuToggle?.querySelector('.icon-menu')?.classList.remove('hidden');
+    menuToggle?.querySelector('.icon-close')?.classList.add('hidden');
+  }
+
   mobileMenu?.querySelectorAll('.mobile-link').forEach(link => {
-    link.addEventListener('click', () => {
-      mobileMenu.classList.add('hidden');
-      menuToggle?.setAttribute('aria-expanded', 'false');
-      menuToggle?.querySelector('.icon-menu')?.classList.remove('hidden');
-      menuToggle?.querySelector('.icon-close')?.classList.add('hidden');
-    });
+    link.addEventListener('click', closeMobileMenu);
+  });
+
+  // Esc fecha o menu e devolve o foco ao botão
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && mobileMenu && !mobileMenu.classList.contains('hidden')) {
+      closeMobileMenu();
+      menuToggle?.focus();
+    }
   });
 
   // PWA install — só mobile/tablet e não em standalone

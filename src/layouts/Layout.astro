@@ -69,31 +69,18 @@ import '../styles/global.css'
       const theme = localStorage.getItem('theme') ?? 'dark';
       document.documentElement.classList.toggle('dark', theme === 'dark');
 
-      const lang = localStorage.getItem('lang') ?? 'pt';
+      const lang = localStorage.getItem('lang') ?? 'en';
       const langMap = {
         pt: 'pt-BR',
         en: 'en',
         es: 'es'
       };
-      document.documentElement.lang = langMap[lang] || 'pt-BR';
-
-      // Update skip link text on load
-      const skipLinkTranslations = {
-        'pt-BR': 'Pular para o conteúdo',
-        'en': 'Skip to content',
-        'es': 'Saltar al contenido'
-      };
-      const skipLink = document.querySelector('.skip-link');
-      if (skipLink) {
-        skipLink.textContent = skipLinkTranslations[langMap[lang]] || skipLinkTranslations['pt-BR'];
-      }
+      document.documentElement.lang = langMap[lang] || 'en';
     </script>
   </head>
   <body class="bg-white dark:bg-zinc-900 text-zinc-900 dark:text-white">
     <a href="#main" class="skip-link" data-i18n="aria.skipLink">Pular para o conteúdo</a>
-    <main id="main">
-      <slot />
-    </main>
+    <slot />
     <script is:inline>
     if ('serviceWorker' in navigator) {
       window.addEventListener('load', () => {

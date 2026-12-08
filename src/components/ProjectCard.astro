@@ -12,16 +12,16 @@ interface Props {
 const { name, description, stack, githubUrl, liveUrl, i18nKey, image } = Astro.props;
 ---
 
-<div class="card">
+<article class="card">
   {image && (
     <div class="card-image-wrap">
-      <img src={image} alt={name} class="card-image" loading="lazy" />
-      <div class="card-overlay">
+      <img src={image} alt={name} class="card-image" loading="lazy" decoding="async" />
+      <div class="card-overlay" aria-hidden="true">
         {githubUrl && (
-          <a href={githubUrl} target="_blank" rel="noopener noreferrer" class="overlay-btn" aria-label={`Ver código do ${name} no GitHub`} data-i18n="card.github">GitHub</a>
+          <a href={githubUrl} target="_blank" rel="noopener noreferrer" class="overlay-btn" tabindex="-1" data-i18n="card.github">GitHub</a>
         )}
         {liveUrl && (
-          <a href={liveUrl} target="_blank" rel="noopener noreferrer" class="overlay-btn overlay-btn--primary" aria-label={`Ver ${name} ao vivo`} data-i18n="card.viewProject">Ver projeto</a>
+          <a href={liveUrl} target="_blank" rel="noopener noreferrer" class="overlay-btn overlay-btn--primary" tabindex="-1" data-i18n="card.viewProject">Ver projeto</a>
         )}
       </div>
     </div>
@@ -31,22 +31,22 @@ const { name, description, stack, githubUrl, liveUrl, i18nKey, image } = Astro.p
     <h3 class="card-title">{name}</h3>
     <p class="card-description" data-i18n={i18nKey}>{description}</p>
 
-    <div class="card-stack">
+    <ul class="card-stack" role="list">
       {stack.map(tech => (
-        <span class="card-badge">{tech}</span>
+        <li class="card-badge">{tech}</li>
       ))}
-    </div>
+    </ul>
 
     <div class="card-links">
       {githubUrl && (
-        <a href={githubUrl} target="_blank" rel="noopener noreferrer" class="card-link" aria-label={`Ver código do ${name} no GitHub`} data-i18n="card.github">GitHub →</a>
+        <a href={githubUrl} target="_blank" rel="noopener noreferrer" class="card-link"><span data-i18n="card.github">GitHub</span> <span aria-hidden="true">→</span><span class="sr-only"> {name} <span data-i18n="card.newTab">(abre em nova aba)</span></span></a>
       )}
       {liveUrl && (
-        <a href={liveUrl} target="_blank" rel="noopener noreferrer" class="card-link" aria-label={`Ver ${name} ao vivo`} data-i18n="card.viewProject">Ver projeto →</a>
+        <a href={liveUrl} target="_blank" rel="noopener noreferrer" class="card-link"><span data-i18n="card.viewProject">Ver projeto</span> <span aria-hidden="true">→</span><span class="sr-only"> {name} <span data-i18n="card.newTab">(abre em nova aba)</span></span></a>
       )}
     </div>
   </div>
-</div>
+</article>
 
 <style>
   @reference "../styles/global.css";
