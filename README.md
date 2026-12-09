@@ -73,7 +73,7 @@ Meça sempre no build de produção com `npm run lighthouse` e abra **`http://lo
 
 ## Adicionando um projeto
 
-1. Coloque o screenshot em `public/images/<nome>.webp` (WebP, ~800 px de largura, recorte 4:3).
-2. Adicione um `<ProjectCard>` em `src/pages/index.astro` (seção `#projetos`) com `name`, `image`, `description` (fallback PT), `i18nKey="projects.<chave>.description"`, `stack`, `githubUrl?`, `liveUrl?`.
+1. Coloque o screenshot em `public/images/<nome>.webp` (WebP, 800×600, recorte 4:3, idealmente até ~20 KB para não pesar no Lighthouse).
+2. Adicione um `<ProjectCard>` em `src/pages/index.astro` (seção `#projetos`) com `name`, `image`, `description` (fallback PT), `i18nKey="projects.<chave>.description"`, `stack`, `githubUrl?` (só para repositório público), `liveUrl?` e `npmUrl?` (link do pacote no npm, com o rótulo `card.npm`). A ordem dos cards na página é a ordem em que aparecem no arquivo.
 3. Adicione `projects.<chave>.description` em `pt`, `en` e `es`.
 4. Rode `npm run check-i18n` e `npm run check-wcag`.
