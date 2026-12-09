@@ -139,13 +139,39 @@ import ProjectCard from '../components/ProjectCard.astro';
       <h2 class="section-title" data-i18n="projects.title">Projetos</h2>
       <div class="projects-grid">
         <ProjectCard
-          name="monthctrl-web"
-          image="/images/monthctrl.webp"
-          description="Gerenciador de tarefas mensais com foco em produtividade e organização pessoal."
-          i18nKey="projects.monthctrl.description"
-          stack={["Next.js", "TypeScript", "Tailwind CSS", "Supabase", "Vercel", "awake-ui", "Jest", "Testing Library", "Playwright"]}
-          githubUrl="https://github.com/nill1ma/monthctrl-web"
-          liveUrl="https://monthctrl-app.vercel.app/login"
+          name="awake-ui"
+          image="/images/awake-ui.webp"
+          description="Design system próprio publicado no npm como @awakr/awake-ui, construído sobre Base UI e Tailwind CSS v4, com tokens semânticos, dark mode e Storybook detalhado (.mdx + .stories). 39 componentes acessíveis, versão atual 0.2.15 — base de todos os projetos do portfólio."
+          i18nKey="projects.awakeui.description"
+          stack={["React", "TypeScript", "Base UI", "Tailwind CSS", "Storybook", "tsup", "Vite", "Vitest", "Playwright", "Vercel"]}
+          githubUrl="https://github.com/nill1ma/awake-ui"
+          liveUrl="https://awake-ui.vercel.app"
+          npmUrl="https://www.npmjs.com/package/@awakr/awake-ui"
+        />
+        <ProjectCard
+          name="WriterClub"
+          image="/images/writerclub.webp"
+          description="PWA de escrita criativa offline-first para poemas, músicas e contos, com assistente e revisão de texto por IA."
+          i18nKey="projects.writerclub.description"
+          stack={["React", "TypeScript", "Vite", "Tailwind CSS", "Tiptap", "Dexie.js", "TanStack Query", "Zustand", "Hono", "GraphQL", "Cloudflare Workers", "Cloudflare D1", "Workers AI", "PWA", "awake-ui", "Vitest"]}
+          githubUrl="https://github.com/writerclub-app/writerclub"
+          liveUrl="https://writerclub.app"
+        />
+        <ProjectCard
+          name="CollectiveGan"
+          image="/images/collectivegan.webp"
+          description="Plataforma para encontrar e divulgar eventos veganos — feiras, palestras e festivais da comunidade."
+          i18nKey="projects.collectivegan.description"
+          stack={["Astro", "React", "TypeScript", "Tailwind CSS", "TanStack Query", "Hono", "Cloudflare Workers", "Cloudflare D1", "Cloudflare R2", "PWA", "awake-ui", "Vitest", "Testing Library"]}
+          liveUrl="https://collectivegan.com/"
+        />
+        <ProjectCard
+          name="AdopetNest"
+          image="/images/adopet.webp"
+          description="Plataforma de adoção de animais que conecta quem quer doar um pet a quem quer adotar."
+          i18nKey="projects.adopet.description"
+          stack={["Astro", "React", "TypeScript", "Tailwind CSS", "Hono", "Cloudflare Workers", "Cloudflare D1", "Cloudflare R2", "Drizzle ORM", "better-auth", "Resend", "PWA", "awake-ui"]}
+          liveUrl="https://adopetnest.com/"
         />
         <ProjectCard
           name="awakr"
@@ -163,32 +189,6 @@ import ProjectCard from '../components/ProjectCard.astro';
           stack={["React", "TypeScript", "Vite", "Tailwind CSS", "Firebase", "Cloudflare", "PWA", "OneSignal", "awake-ui", "Vitest", "Testing Library"]}
           githubUrl="https://github.com/cyclehabits/cyclehabits"
           liveUrl="https://cyclehabits.app"
-        />
-        <ProjectCard
-          name="awake-ui"
-          image="/images/awake-ui.webp"
-          description="Biblioteca de componentes UI para React, inspirada no Material UI, para uso em projetos pessoais e profissionais."
-          i18nKey="projects.awakeui.description"
-          stack={["React", "TypeScript", "Tailwind CSS", "Storybook", "Vite", "Vitest", "Playwright", "Vercel"]}
-          githubUrl="https://github.com/nill1ma/awake-ui"
-          liveUrl="https://awake-ui.vercel.app"
-        />
-        <ProjectCard
-          name="AdopetNest"
-          image="/images/adopet.webp"
-          description="Plataforma de adoção de animais que conecta quem quer doar um pet a quem quer adotar."
-          i18nKey="projects.adopet.description"
-          stack={["Astro", "React", "TypeScript", "Tailwind CSS", "Hono", "Cloudflare Workers", "Cloudflare D1", "Cloudflare R2", "Drizzle ORM", "better-auth", "Resend", "PWA", "awake-ui"]}
-          liveUrl="https://adopetnest.com/"
-        />
-        <ProjectCard
-          name="WriterClub"
-          image="/images/writerclub.webp"
-          description="PWA de escrita criativa offline-first para poemas, músicas e contos, com assistente e revisão de texto por IA."
-          i18nKey="projects.writerclub.description"
-          stack={["React", "TypeScript", "Vite", "Tailwind CSS", "Tiptap", "Dexie.js", "TanStack Query", "Zustand", "Hono", "GraphQL", "Cloudflare Workers", "Cloudflare D1", "Workers AI", "PWA", "awake-ui", "Vitest"]}
-          githubUrl="https://github.com/writerclub-app/writerclub"
-          liveUrl="https://writerclub.app"
         />
       </div>
     </section>

@@ -5,11 +5,12 @@ interface Props {
   stack: string[];
   githubUrl?: string;
   liveUrl?: string;
+  npmUrl?: string;
   i18nKey?: string;
   image?: string;
 }
 
-const { name, description, stack, githubUrl, liveUrl, i18nKey, image } = Astro.props;
+const { name, description, stack, githubUrl, liveUrl, npmUrl, i18nKey, image } = Astro.props;
 ---
 
 <article class="card">
@@ -19,6 +20,9 @@ const { name, description, stack, githubUrl, liveUrl, i18nKey, image } = Astro.p
       <div class="card-overlay" aria-hidden="true">
         {githubUrl && (
           <a href={githubUrl} target="_blank" rel="noopener noreferrer" class="overlay-btn" tabindex="-1" data-i18n="card.github">GitHub</a>
+        )}
+        {npmUrl && (
+          <a href={npmUrl} target="_blank" rel="noopener noreferrer" class="overlay-btn" tabindex="-1" data-i18n="card.npm">npm</a>
         )}
         {liveUrl && (
           <a href={liveUrl} target="_blank" rel="noopener noreferrer" class="overlay-btn overlay-btn--primary" tabindex="-1" data-i18n="card.viewProject">Ver projeto</a>
@@ -40,6 +44,9 @@ const { name, description, stack, githubUrl, liveUrl, i18nKey, image } = Astro.p
     <div class="card-links">
       {githubUrl && (
         <a href={githubUrl} target="_blank" rel="noopener noreferrer" class="card-link"><span data-i18n="card.github">GitHub</span> <span aria-hidden="true">→</span><span class="sr-only"> {name} <span data-i18n="card.newTab">(abre em nova aba)</span></span></a>
+      )}
+      {npmUrl && (
+        <a href={npmUrl} target="_blank" rel="noopener noreferrer" class="card-link"><span data-i18n="card.npm">npm</span> <span aria-hidden="true">→</span><span class="sr-only"> {name} <span data-i18n="card.newTab">(abre em nova aba)</span></span></a>
       )}
       {liveUrl && (
         <a href={liveUrl} target="_blank" rel="noopener noreferrer" class="card-link"><span data-i18n="card.viewProject">Ver projeto</span> <span aria-hidden="true">→</span><span class="sr-only"> {name} <span data-i18n="card.newTab">(abre em nova aba)</span></span></a>
