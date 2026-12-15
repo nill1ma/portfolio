@@ -43,7 +43,7 @@ function runAxe(): Promise<number> {
   return new Promise((resolve) => {
     const axe = spawn(
       'npx',
-      ['axe', URL, '--tags', 'wcag2a,wcag2aa,wcag21a,wcag21aa', '--load-delay', '1000', '--exit'],
+      ['axe', URL, '--tags', 'wcag2a,wcag2aa,wcag21a,wcag21aa,wcag22aa', '--load-delay', '1000', '--exit'],
       { stdio: 'inherit' },
     );
     axe.on('close', (code) => resolve(code ?? 1));

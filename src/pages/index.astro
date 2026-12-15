@@ -96,6 +96,15 @@ import ProjectCard from '../components/ProjectCard.astro';
           <li class="tech-badge tech-badge--text">Workers AI</li>
         </ul>
       </div>
+      <div class="ai-tools">
+        <h3 class="ai-tools-title" data-i18n="technologies.quality.title">Qualidade neste site</h3>
+        <p class="section-text ai-tools-text" data-i18n="technologies.quality.text">Este portfólio tem nota 100 em Performance, Acessibilidade, Boas Práticas e SEO no Lighthouse, no mobile e no desktop, e segue a WCAG 2.2 AA. Um pre-commit com Husky roda checagem de acessibilidade (axe), cobertura de chaves i18n nos 3 idiomas e lint antes de cada commit.</p>
+        <ul class="tech-section-badges ai-tools-list" role="list">
+          <li class="tech-badge tech-badge--text">Lighthouse 100</li>
+          <li class="tech-badge tech-badge--text">WCAG 2.2 AA</li>
+          <li class="tech-badge tech-badge--text">Husky pre-commit</li>
+        </ul>
+      </div>
     </section>
 
     <section id="sobre" class="section">
@@ -126,9 +135,9 @@ import ProjectCard from '../components/ProjectCard.astro';
             <span class="exp-period" data-i18n="experience.periodNtt">out/2023 — jan/2024</span>
           </div>
           <span class="exp-role">Senior Frontend Developer</span>
-          <p class="exp-desc" data-i18n="experience.ntt">Desenvolvimento e manutenção de features frontend em ambiente enterprise de grande porte, com entrega consistente em workflows ágeis distribuídos.</p>
+          <p class="exp-desc" data-i18n="experience.ntt">Atuação full stack em sistema corporativo de abertura de chamados: camada BFF (Backend for Frontend) em NestJS consolidando chamadas a múltiplos serviços para o cliente React, frontend estruturado com Atomic Design, Styled Components, React Query e Zustand, e monitoramento e investigação de problemas em produção com Datadog. Acompanhamento de 1 estagiário durante o engajamento.</p>
           <div class="exp-stack">
-            <span>React</span><span>TypeScript</span><span>Styled Components</span>
+            <span>React</span><span>TypeScript</span><span>NestJS</span><span>Styled Components</span><span>React Query</span><span>Zustand</span><span>Datadog</span>
           </div>
         </div>
         <div class="exp-item">
@@ -137,7 +146,7 @@ import ProjectCard from '../components/ProjectCard.astro';
             <span class="exp-period" data-i18n="experience.periodTw">mar/2021 — ago/2023</span>
           </div>
           <span class="exp-role">Senior Frontend Developer</span>
-          <p class="exp-desc" data-i18n="experience.thoughtworks">Soluções frontend e fullstack para clientes de múltiplos setores na maior consultoria de tecnologia do mundo. Liderou treinamentos internos de JavaScript e React.js, conduziu entrevistas técnicas e apoiou onboarding de novos engenheiros. Monitoramento de incidentes em produção com Kibana.</p>
+          <p class="exp-desc" data-i18n="experience.thoughtworks">Soluções full stack para clientes de múltiplos setores em uma das principais consultorias de tecnologia do mundo, com Next.js e API routes como camada BFF agregando dados de múltiplos serviços internos, da decisão de arquitetura ao deploy em produção. Liderou treinamentos internos de JavaScript e React.js, conduziu entrevistas técnicas e apoiou onboarding de novos engenheiros. Monitoramento de incidentes em produção com Kibana.</p>
           <div class="exp-stack">
             <span>React</span><span>TypeScript</span><span>Next.js</span><span>Node.js</span><span>Redux</span><span>Jest</span><span>Playwright</span><span>Kibana</span>
           </div>
@@ -174,9 +183,9 @@ import ProjectCard from '../components/ProjectCard.astro';
         <ProjectCard
           name="CollectiveGan"
           image="/images/collectivegan.webp"
-          description="Plataforma para encontrar e divulgar eventos veganos — feiras, palestras e festivais da comunidade."
+          description="Plataforma para encontrar e divulgar eventos veganos: feiras, palestras e festivais da comunidade. GA4 com tagueamento de jornada nos funis de descoberta, cadastro e criação de eventos: biblioteca tipada com 7 eventos customizados, integração ao DebugView, plano de tagueamento documentado e 13 testes em Vitest."
           i18nKey="projects.collectivegan.description"
-          stack={["Astro", "React", "TypeScript", "Tailwind CSS", "TanStack Query", "Hono", "Cloudflare Workers", "Cloudflare D1", "Cloudflare R2", "PWA", "awake-ui", "Vitest", "Testing Library"]}
+          stack={["Astro", "React", "TypeScript", "Tailwind CSS", "TanStack Query", "Hono", "Cloudflare Workers", "Cloudflare D1", "Cloudflare R2", "PWA", "awake-ui", "GA4", "Vitest", "Testing Library"]}
           liveUrl="https://collectivegan.com/"
         />
         <ProjectCard
@@ -184,7 +193,7 @@ import ProjectCard from '../components/ProjectCard.astro';
           image="/images/adopet.webp"
           description="Plataforma de adoção de animais que conecta quem quer doar um pet a quem quer adotar."
           i18nKey="projects.adopet.description"
-          stack={["Astro", "React", "TypeScript", "Tailwind CSS", "Hono", "Cloudflare Workers", "Cloudflare D1", "Cloudflare R2", "Drizzle ORM", "better-auth", "Resend", "PWA", "awake-ui"]}
+          stack={["Astro", "React", "TypeScript", "Tailwind CSS", "Hono", "Cloudflare Workers", "Cloudflare D1", "Cloudflare R2", "Drizzle ORM", "better-auth", "Resend", "SEO", "PWA", "awake-ui"]}
           liveUrl="https://adopetnest.com/"
         />
         <ProjectCard
