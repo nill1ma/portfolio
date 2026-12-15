@@ -82,6 +82,7 @@ import ProjectCard from '../components/ProjectCard.astro';
         <span class="tech-badge"><img src="/icons/zustand.webp" alt="" width="20" height="20" loading="lazy" decoding="async" />Zustand</span>
         <span class="tech-badge"><img src="/icons/react.svg" alt="" width="20" height="20" loading="lazy" decoding="async" />Context API</span>
         <span class="tech-badge"><img src="/icons/react-query.svg" alt="" width="20" height="20" loading="lazy" decoding="async" />React Query</span>
+        <span class="tech-badge"><span class="tech-badge-emoji" aria-hidden="true">🐶</span>Husky</span>
       </div>
       <div class="ai-tools">
         <h3 class="ai-tools-title" data-i18n="technologies.ai.title">IA no dia a dia</h3>
@@ -166,7 +167,7 @@ import ProjectCard from '../components/ProjectCard.astro';
           image="/images/writerclub.webp"
           description="PWA de escrita criativa offline-first para poemas, músicas e contos, com assistente e revisão de texto por IA."
           i18nKey="projects.writerclub.description"
-          stack={["React", "TypeScript", "Vite", "Tailwind CSS", "Tiptap", "Dexie.js", "TanStack Query", "Zustand", "Hono", "GraphQL", "Cloudflare Workers", "Cloudflare D1", "Workers AI", "Gemini", "PWA", "awake-ui", "Vitest"]}
+          stack={["React", "TypeScript", "Vite", "Tailwind CSS", "Tiptap", "Dexie.js", "TanStack Query", "Zustand", "Hono", "GraphQL", "Cloudflare Workers", "Cloudflare D1", "Workers AI", "Gemini", "PWA", "awake-ui", "Vitest", "Husky"]}
           githubUrl="https://github.com/writerclub-app/writerclub"
           liveUrl="https://writerclub.app"
         />
@@ -709,6 +710,12 @@ import ProjectCard from '../components/ProjectCard.astro';
     width: 20px;
     height: 20px;
     object-fit: contain;
+  }
+  .tech-badge-emoji {
+    width: 20px;
+    font-size: 1rem;
+    line-height: 20px;
+    text-align: center;
   }
   .tech-badge--text {
     padding: 0.4rem 0.75rem;
